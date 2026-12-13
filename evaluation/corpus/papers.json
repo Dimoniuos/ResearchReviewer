@@ -1,0 +1,102 @@
+[
+  {
+    "id": "2004.04906v3",
+    "title": "Dense Passage Retrieval for Open-Domain Question Answering",
+    "source_url": "https://arxiv.org/abs/2004.04906v3",
+    "pdf_url": "https://arxiv.org/pdf/2004.04906v3",
+    "sha256": "3e67fc1a9977715acf722d85f0b7d124b03715e975f6310a4d6c12094190912f",
+    "total_pages": 13,
+    "substantive_pages": 8,
+    "file": "2004.04906v3.pdf"
+  },
+  {
+    "id": "2005.11401v4",
+    "title": "Retrieval-Augmented Generation for Knowledge-Intensive NLP Tasks",
+    "source_url": "https://arxiv.org/abs/2005.11401v4",
+    "pdf_url": "https://arxiv.org/pdf/2005.11401v4",
+    "sha256": "23e3249e9a1e75418d82efecab0ea8c4d033b89c93742f63208d47ce01f21233",
+    "total_pages": 19,
+    "substantive_pages": 9,
+    "file": "2005.11401v4.pdf"
+  },
+  {
+    "id": "2305.14627v2",
+    "title": "Enabling Large Language Models to Generate Text with Citations",
+    "source_url": "https://arxiv.org/abs/2305.14627v2",
+    "pdf_url": "https://arxiv.org/pdf/2305.14627v2",
+    "sha256": "ac8809fe3ca1d52a413f41ef97afd71c43924944d512c90477ec0c28f2ea3a4d",
+    "total_pages": 24,
+    "substantive_pages": 9,
+    "file": "2305.14627v2.pdf"
+  },
+  {
+    "id": "2307.03172v3",
+    "title": "Lost in the Middle: How Language Models Use Long Contexts",
+    "source_url": "https://arxiv.org/abs/2307.03172v3",
+    "pdf_url": "https://arxiv.org/pdf/2307.03172v3",
+    "sha256": "653b29619eae2ae4b361d7bdcdc06db4bedcb1b0eabe31814036beca8c1af0b1",
+    "total_pages": 18,
+    "substantive_pages": 10,
+    "file": "2307.03172v3.pdf"
+  },
+  {
+    "id": "2309.15217v2",
+    "title": "Ragas: Automated Evaluation of Retrieval Augmented Generation",
+    "source_url": "https://arxiv.org/abs/2309.15217v2",
+    "pdf_url": "https://arxiv.org/pdf/2309.15217v2",
+    "sha256": "6c24762a3f277fd120ed1adf34b01420ecf92f18ff6d1b5435fa0a09cb804ecb",
+    "total_pages": 8,
+    "substantive_pages": 5,
+    "file": "2309.15217v2.pdf"
+  },
+  {
+    "id": "2310.04408v1",
+    "title": "RECOMP: Improving Retrieval-Augmented LMs with Compression and Selective Augmentation",
+    "source_url": "https://arxiv.org/abs/2310.04408v1",
+    "pdf_url": "https://arxiv.org/pdf/2310.04408v1",
+    "sha256": "9d8aa7881e786d6b3593fe6c60bc2e52944aee82ab6ca577097618baf8d21066",
+    "total_pages": 23,
+    "substantive_pages": 9,
+    "file": "2310.04408v1.pdf"
+  },
+  {
+    "id": "2310.11511v1",
+    "title": "Self-RAG: Learning to Retrieve, Generate, and Critique through Self-Reflection",
+    "source_url": "https://arxiv.org/abs/2310.11511v1",
+    "pdf_url": "https://arxiv.org/pdf/2310.11511v1",
+    "sha256": "d9eaa1398abac0df67a9d0933a5bf8b6d9d83d2e72da2a486073cd842dd52978",
+    "total_pages": 30,
+    "substantive_pages": 10,
+    "file": "2310.11511v1.pdf"
+  },
+  {
+    "id": "2310.13548v4",
+    "title": "Towards Understanding Sycophancy in Language Models",
+    "source_url": "https://arxiv.org/abs/2310.13548v4",
+    "pdf_url": "https://arxiv.org/pdf/2310.13548v4",
+    "sha256": "ee764bd30119f2146f2e130a099d6d313fca6c70ab07b17b7fdbde456d96be36",
+    "total_pages": 35,
+    "substantive_pages": 9,
+    "file": "2310.13548v4.pdf"
+  },
+  {
+    "id": "2311.09476v2",
+    "title": "ARES: An Automated Evaluation Framework for Retrieval-Augmented Generation Systems",
+    "source_url": "https://arxiv.org/abs/2311.09476v2",
+    "pdf_url": "https://arxiv.org/pdf/2311.09476v2",
+    "sha256": "16f092b08cce88da551a15a978b51721199e93dc95df406089813411fa51ebec",
+    "total_pages": 17,
+    "substantive_pages": 8,
+    "file": "2311.09476v2.pdf"
+  },
+  {
+    "id": "2408.08067v2",
+    "title": "RAGChecker: A Fine-grained Framework for Diagnosing Retrieval-Augmented Generation",
+    "source_url": "https://arxiv.org/abs/2408.08067v2",
+    "pdf_url": "https://arxiv.org/pdf/2408.08067v2",
+    "sha256": "1034bf8f0b909895540e093f2d42d6d81f1dfae51711fcf1b0379dc834c084c2",
+    "total_pages": 27,
+    "substantive_pages": 9,
+    "file": "2408.08067v2.pdf"
+  }
+]
