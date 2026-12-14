@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "alisa": {
+      "command": "/absolute/path/to/python",
+      "args": [
+        "-m",
+        "alisa.mcp_server"
+      ],
+      "cwd": "/absolute/path/to/project",
+      "alwaysAllow": [],
+      "disabled": false
+    }
+  }
+}

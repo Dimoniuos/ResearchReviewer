@@ -1,0 +1,10 @@
+{
+  "commit": "c035ec3 (base before week-08 local edits; holdout copied unchanged from week-07)",
+  "model": "gpt://b1g3i7qb6nptfp9d8u6q/qwen3.6-35b-a3b/latest",
+  "reasoning": "default (env/config default; not overridden in run_eval)",
+  "today": "2026-07-21",
+  "dataset": "alisa/golden/holdout.json (20 cases h-001..h-020, identical to week-07/alisa/golden/holdout.json)",
+  "semantic": false,
+  "target": 0,
+  "first_run": "reports/first_holdout.json"
+}
