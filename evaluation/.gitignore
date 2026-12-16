@@ -1,0 +1,4 @@
+/corpus/pdfs/
+__pycache__/
+.pytest_cache/
+/runs/

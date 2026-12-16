@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="color-scheme" content="light dark">
+    <title>ResearchReviewer</title>
+    <link rel="stylesheet" href="/app.css">
+    <script src="/app.js" defer></script>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="/">ResearchReviewer</a>
+        <div class="topbar-actions">
+          <span class="connection" id="connection" role="status">Проверяем подключение</span>
+          <a class="quiet-button demo-link" id="demo-link" href="?demo=1">Готовое демо</a>
+          <button type="button" class="quiet-button" id="memory-button">Память</button>
+          <button type="button" class="quiet-button" id="new-chat">Новый диалог</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="workspace">
+      <section class="introduction" aria-labelledby="page-title">
+        <h1 id="page-title">Проверка научных утверждений</h1>
+        <p>Проверьте утверждение по публикациям и откройте фрагменты, на которых основан вывод.</p>
+      </section>
+
+      <section class="conversation" aria-label="Чат проверки утверждений">
+        <div class="messages" id="messages" role="log" aria-label="Сообщения"></div>
+
+        <form id="claim-form" class="composer">
+          <label for="claim">Утверждение</label>
+          <textarea id="claim" name="claim" rows="2" maxlength="2000" required
+            placeholder="Что вы хотите проверить?"></textarea>
+          <div class="composer-actions">
+            <div class="example" id="example" hidden>
+              <button type="button" class="example-button" id="example-button" aria-describedby="example-description">Подставить пример</button>
+              <p id="example-description">Пример по тестовой таблице.</p>
+            </div>
+            <div class="composer-controls">
+              <label class="mode-field" id="mode-field" hidden>
+                Режим
+                <select id="mode-select" name="mode">
+                  <option value="two_agents">Два агента</option>
+                  <option value="single_agent">Один агент</option>
+                </select>
+              </label>
+              <button class="submit-button" id="submit-button" type="submit">Проверить</button>
+            </div>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <dialog id="memory-dialog" aria-labelledby="memory-title">
+      <form id="memory-form">
+        <div class="memory-heading">
+          <h2 id="memory-title">Память</h2>
+          <button type="button" class="quiet-button" id="memory-close">Закрыть</button>
+        </div>
+        <p>Язык и подробность ответа сохраняются для следующих диалогов в этом браузере.</p>
+        <p id="memory-status" role="status"></p>
+        <div class="memory-fields" id="memory-fields" hidden>
+          <label for="memory-language">Язык ответа</label>
+          <select id="memory-language">
+            <option value="auto">Язык утверждения</option>
+            <option value="ru">Русский</option>
+            <option value="en">Английский</option>
+          </select>
+          <label for="memory-detail">Подробность</label>
+          <select id="memory-detail">
+            <option value="short">Кратко</option>
+            <option value="detailed">Подробно</option>
+          </select>
+          <div class="memory-actions">
+            <button type="submit" class="submit-button">Сохранить</button>
+            <button type="button" class="quiet-button" id="memory-delete" hidden>Удалить из памяти</button>
+          </div>
+        </div>
+        <div id="memory-confirmation" class="memory-confirmation" hidden>
+          <p id="memory-confirmation-text"></p>
+          <div class="memory-actions">
+            <button type="button" class="submit-button" id="memory-confirm">Подтвердить</button>
+            <button type="button" class="quiet-button" id="memory-cancel">Отмена</button>
+          </div>
+        </div>
+      </form>
+    </dialog>
+  </body>
+</html>
